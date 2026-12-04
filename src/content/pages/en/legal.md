@@ -1,7 +1,7 @@
 ---
 key: legal
 lang: en
-updated: '2026-11-20'
+updated: '2026-12-04'
 ---
 
 Information about the Stock-o-mètre website, published in accordance with French law (Article 6 of Law No. 2004-575 of 21 June 2004 on confidence in the digital economy).
@@ -34,4 +34,4 @@ Stock-o-mètre is a decision-support tool provided free of charge and without wa
 
 ## Personal data
 
-The site collects no personal data and sets no cookies. See the [Privacy](/en/privacy/) page.
+The site sets no cookies and collects no personal data; it only counts visits with GoatCounter, a free, open-source, cookie-free tool that receives just the address of the page viewed, the referring page, the screen width and technical browser information, never the content of your files. See the [Privacy](/en/privacy/) page.

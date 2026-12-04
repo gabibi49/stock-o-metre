@@ -8,3 +8,4 @@ lighthouse/
 tests/fixtures/
 public/*.csv
 src/content/guides/
+public/goatcounter.js

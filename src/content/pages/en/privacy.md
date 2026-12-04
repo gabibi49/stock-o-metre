@@ -1,16 +1,16 @@
 ---
 key: privacy
 lang: en
-updated: '2026-11-24'
+updated: '2026-12-04'
 ---
 
-**In short: Stock-o-mètre collects no data.** Your file is read and analysed in your browser. It is never sent to any server.
+**In short: Stock-o-mètre collects no data from your files.** Your file is read and analysed in your browser. It is never sent to any server.
 
 ## Your file stays on your computer
 
 - The file you load is read locally by your browser, using a _Web Worker_, a program that runs on your own machine.
 - Nothing is uploaded: the site has no application server, no database and no API. It consists only of static files (pages, scripts, styles).
-- A Content Security Policy (CSP) forbids the browser from connecting to any site other than this one. An automated test checks at every update that no network request is made while a file is analysed.
+- A Content Security Policy (CSP) forbids the browser from connecting to any site other than this one, with the sole exception of the visit counter described below. An automated test checks at every update that no network request is made while a file is analysed.
 - Exports (results CSV, chart images) are generated in your browser and saved directly to your computer.
 - When you close or reload the page, the data held in memory is gone.
 
@@ -19,7 +19,8 @@ You can check this yourself: open your browser’s developer tools (Network tab)
 ## No cookies, no trackers
 
 - No cookies are set.
-- No analytics, no advertising pixels, no third-party scripts.
+- A single analytics tool: GoatCounter, open source and cookie-free, counts page views. It receives the page address, the referring page, the screen width and technical browser information, never the content of your files.
+- No advertising pixels, no third-party scripts: the counting script is served from this site.
 - No fonts, libraries or images are loaded from another site: everything is served from this site.
 
 ## What your browser remembers

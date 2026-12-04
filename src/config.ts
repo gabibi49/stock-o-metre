@@ -16,14 +16,16 @@ export const GOOGLE_SITE_VERIFICATION = '';
  * Aucun 'unsafe-inline' : Astro est configuré pour ne rien insérer en ligne.
  * Les blocs <script type="application/ld+json"> et application/json sont des
  * données, jamais exécutées : la CSP ne les concerne pas.
+ * Seule exception à 'self' : le compteur de visites GoatCounter (script servi
+ * localement, envoi du compte vers gabibi49.goatcounter.com).
  */
 export const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
   "script-src 'self'",
   "style-src 'self'",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob: https://gabibi49.goatcounter.com",
   "worker-src 'self' blob:",
-  "connect-src 'self'",
+  "connect-src 'self' https://gabibi49.goatcounter.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'none'",

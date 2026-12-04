@@ -1,7 +1,7 @@
 ---
 key: legal
 lang: fr
-updated: '2026-11-20'
+updated: '2026-12-04'
 ---
 
 Conformément à l’article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique, voici les informations relatives au site Stock-o-mètre.
@@ -36,4 +36,4 @@ Stock-o-mètre est un outil d’aide à la décision fourni gratuitement et sans
 
 ## Données personnelles
 
-Le site ne collecte aucune donnée personnelle et ne dépose aucun cookie. Voir la page [Confidentialité](/fr/confidentialite/).
+Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle ; il mesure seulement le nombre de visites avec GoatCounter, un outil libre et sans cookie qui ne reçoit que l’adresse de la page vue, la page de provenance, la largeur d’écran et des informations techniques du navigateur, jamais le contenu de vos fichiers. Voir la page [Confidentialité](/fr/confidentialite/).

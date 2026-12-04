@@ -1,16 +1,16 @@
 ---
 key: privacy
 lang: fr
-updated: '2026-11-24'
+updated: '2026-12-04'
 ---
 
-**En résumé : Stock-o-mètre ne collecte aucune donnée.** Votre fichier est lu et analysé dans votre navigateur. Il n’est jamais envoyé sur un serveur.
+**En résumé : Stock-o-mètre ne collecte aucune donnée de vos fichiers.** Votre fichier est lu et analysé dans votre navigateur. Il n’est jamais envoyé sur un serveur.
 
 ## Votre fichier reste sur votre ordinateur
 
 - Le fichier que vous chargez est lu localement par votre navigateur, au moyen d’un _Web Worker_, un programme qui tourne sur votre propre machine.
 - Aucun envoi : le site n’a pas de serveur applicatif, pas de base de données et pas d’API. Il s’agit uniquement de fichiers statiques (pages, scripts, styles).
-- Une politique de sécurité du contenu (CSP) interdit au navigateur toute connexion vers un autre site que celui-ci. Un test automatisé vérifie à chaque mise à jour qu’aucune requête réseau ne part pendant l’analyse d’un fichier.
+- Une politique de sécurité du contenu (CSP) interdit au navigateur toute connexion vers un autre site que celui-ci, à la seule exception du compteur de visites décrit plus bas. Un test automatisé vérifie à chaque mise à jour qu’aucune requête réseau ne part pendant l’analyse d’un fichier.
 - Les exports (CSV des résultats, images des graphiques) sont fabriqués dans votre navigateur et enregistrés directement sur votre ordinateur.
 - Quand vous fermez ou rechargez la page, les données en mémoire disparaissent.
 
@@ -19,7 +19,8 @@ Vous pouvez le vérifier vous-même : ouvrez les outils de développement de vot
 ## Pas de cookie, pas de traceur
 
 - Aucun cookie n’est déposé.
-- Aucun outil de mesure d’audience, aucun pixel publicitaire, aucun script tiers.
+- Une seule mesure d’audience : GoatCounter, outil libre et sans cookie, compte les pages vues. Il reçoit l’adresse de la page, la page de provenance, la largeur d’écran et des informations techniques du navigateur, jamais le contenu de vos fichiers.
+- Aucun pixel publicitaire, aucun script tiers : le script de comptage est servi depuis ce site.
 - Aucune police, bibliothèque ou image n’est chargée depuis un autre site : tout est servi depuis ce site.
 
 ## Ce qui est mémorisé dans votre navigateur

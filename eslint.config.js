@@ -36,6 +36,7 @@ export default defineConfig(
       'playwright-report/',
       'test-results/',
       'lighthouse/',
+      'public/goatcounter.js',
     ],
   },
   js.configs.recommended,
