@@ -8,7 +8,7 @@
  * 'AbCdEf123…'. Laisser vide tant que la propriété n'est pas créée.
  * Aucune balise n'est émise si la valeur est vide (voir README.md).
  */
-export const GOOGLE_SITE_VERIFICATION = '';
+export const GOOGLE_SITE_VERIFICATION = 'ZJGqGy2yGAqIy3NUIUua3t6P3uquFrbEspN9-x2QVVU';
 
 /**
  * Content-Security-Policy appliquée par balise meta sur toutes les pages
